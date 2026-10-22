@@ -1,9 +1,18 @@
 body {
     font-family: "Eurostile Round Condensed";
-    color: white;
-    background-color: linear-gradient(#ffffff #000000);
+    color: rgb(255, 255, 255);
+    background: fixed linear-gradient(#161616, #000000);
+    text-align: center;
 }
 
 h1 {
-    color: white
+    color: white;
+    text-align: center;
+}
+
+img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 256px;
 }
