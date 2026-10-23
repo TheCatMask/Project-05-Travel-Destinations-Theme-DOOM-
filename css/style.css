@@ -19,7 +19,12 @@ img {
     margin-right: auto;
     width: 256px;
     display: block;
+}
 
+#imgthumbnail {
+    width: 754px;
+    height: 265px;
+    object-fit: fill;
 }
 
 #logo {
@@ -75,3 +80,9 @@ img {
     opacity: 1;
 }
 
+button {
+    color: white;
+    font-family: "Eurostile Round Condensed";
+    font-size: 32px;
+    background-color: #000000;
+}
