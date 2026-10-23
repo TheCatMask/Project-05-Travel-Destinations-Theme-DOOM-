@@ -18,6 +18,7 @@ img {
     margin-left: auto;
     margin-right: auto;
     width: 256px;
+    display: block;
 
 }
 
@@ -29,8 +30,48 @@ img {
     padding: 20px;
 }
 
-#destination {
+.destination {
+    display: block;
+}
+
+.destinationimage {
     width: 754px;
     height: 265px;
     object-fit: fill;
 }
+
+.destinationoverlay {
+    
+    left: 0;
+    right: 0;
+    
+
+    width: 754px;
+    height: 265px;
+    
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: -265px;
+
+    position: absolute;
+    opacity: 0;
+    transition: .5s ease;
+    background-color: #00000073;
+}
+
+.destinationtext {
+    color: white;
+    font-size: 32px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.destinationoverlay:hover {
+    opacity: 1;
+}
+
